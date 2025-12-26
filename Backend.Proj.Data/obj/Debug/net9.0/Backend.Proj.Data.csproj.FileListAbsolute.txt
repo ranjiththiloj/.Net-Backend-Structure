@@ -1,0 +1,17 @@
+D:\Backend-Structure\Backend.Proj.Data\bin\Debug\net9.0\Backend.Proj.Data.deps.json
+D:\Backend-Structure\Backend.Proj.Data\bin\Debug\net9.0\Backend.Proj.Data.runtimeconfig.json
+D:\Backend-Structure\Backend.Proj.Data\bin\Debug\net9.0\Backend.Proj.Data.dll
+D:\Backend-Structure\Backend.Proj.Data\bin\Debug\net9.0\Backend.Proj.Data.pdb
+D:\Backend-Structure\Backend.Proj.Data\bin\Debug\net9.0\Backend.Proj.Common.dll
+D:\Backend-Structure\Backend.Proj.Data\bin\Debug\net9.0\Backend.Proj.Common.pdb
+D:\Backend-Structure\Backend.Proj.Data\obj\Debug\net9.0\Backend.Proj.Data.csproj.AssemblyReference.cache
+D:\Backend-Structure\Backend.Proj.Data\obj\Debug\net9.0\Backend.Proj.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\Backend-Structure\Backend.Proj.Data\obj\Debug\net9.0\Backend.Proj.Data.AssemblyInfoInputs.cache
+D:\Backend-Structure\Backend.Proj.Data\obj\Debug\net9.0\Backend.Proj.Data.AssemblyInfo.cs
+D:\Backend-Structure\Backend.Proj.Data\obj\Debug\net9.0\Backend.Proj.Data.csproj.CoreCompileInputs.cache
+D:\Backend-Structure\Backend.Proj.Data\obj\Debug\net9.0\Backend..38EE60AE.Up2Date
+D:\Backend-Structure\Backend.Proj.Data\obj\Debug\net9.0\Backend.Proj.Data.dll
+D:\Backend-Structure\Backend.Proj.Data\obj\Debug\net9.0\refint\Backend.Proj.Data.dll
+D:\Backend-Structure\Backend.Proj.Data\obj\Debug\net9.0\Backend.Proj.Data.pdb
+D:\Backend-Structure\Backend.Proj.Data\obj\Debug\net9.0\Backend.Proj.Data.genruntimeconfig.cache
+D:\Backend-Structure\Backend.Proj.Data\obj\Debug\net9.0\ref\Backend.Proj.Data.dll

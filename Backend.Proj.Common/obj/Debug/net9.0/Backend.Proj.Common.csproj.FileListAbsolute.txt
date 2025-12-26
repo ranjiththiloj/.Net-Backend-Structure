@@ -1,0 +1,12 @@
+D:\Backend-Structure\Backend.Proj.Common\bin\Debug\net9.0\Backend.Proj.Common.deps.json
+D:\Backend-Structure\Backend.Proj.Common\bin\Debug\net9.0\Backend.Proj.Common.dll
+D:\Backend-Structure\Backend.Proj.Common\bin\Debug\net9.0\Backend.Proj.Common.pdb
+D:\Backend-Structure\Backend.Proj.Common\obj\Debug\net9.0\Backend.Proj.Common.csproj.AssemblyReference.cache
+D:\Backend-Structure\Backend.Proj.Common\obj\Debug\net9.0\Backend.Proj.Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\Backend-Structure\Backend.Proj.Common\obj\Debug\net9.0\Backend.Proj.Common.AssemblyInfoInputs.cache
+D:\Backend-Structure\Backend.Proj.Common\obj\Debug\net9.0\Backend.Proj.Common.AssemblyInfo.cs
+D:\Backend-Structure\Backend.Proj.Common\obj\Debug\net9.0\Backend.Proj.Common.csproj.CoreCompileInputs.cache
+D:\Backend-Structure\Backend.Proj.Common\obj\Debug\net9.0\Backend.Proj.Common.dll
+D:\Backend-Structure\Backend.Proj.Common\obj\Debug\net9.0\refint\Backend.Proj.Common.dll
+D:\Backend-Structure\Backend.Proj.Common\obj\Debug\net9.0\Backend.Proj.Common.pdb
+D:\Backend-Structure\Backend.Proj.Common\obj\Debug\net9.0\ref\Backend.Proj.Common.dll
